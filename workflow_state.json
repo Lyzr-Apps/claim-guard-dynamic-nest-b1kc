@@ -1,0 +1,54 @@
+{
+  "app_name": "ClaimGuard AI",
+  "description": "Intelligent Claims Processing & Fraud Detection",
+  "pattern": "manager-subagent-hybrid",
+  "agents": {
+    "claims_processing_coordinator": {
+      "agent_id": "69930d6cf39e918121253b8b",
+      "name": "Claims Processing Coordinator",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "managed_agents": [
+        "69930d4c25f124ed758773d7",
+        "69930d4c1642f60bc66327b7",
+        "69930d4c1e16b5280eb4a58b"
+      ]
+    },
+    "intake_parser_agent": {
+      "agent_id": "69930d4c25f124ed758773d7",
+      "name": "Intake Parser Agent",
+      "type": "sub-agent",
+      "model": "gemini-2.5-pro",
+      "provider": "google"
+    },
+    "validation_agent": {
+      "agent_id": "69930d4c1642f60bc66327b7",
+      "name": "Validation Agent",
+      "type": "sub-agent",
+      "model": "claude-sonnet-4-5",
+      "provider": "anthropic"
+    },
+    "fraud_detection_agent": {
+      "agent_id": "69930d4c1e16b5280eb4a58b",
+      "name": "Fraud Detection Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai"
+    },
+    "approval_agent": {
+      "agent_id": "69930d6c25f124ed758773da",
+      "name": "Approval Agent",
+      "type": "independent",
+      "model": "claude-sonnet-4-5",
+      "provider": "anthropic"
+    }
+  },
+  "agent_ids": [
+    "69930d6cf39e918121253b8b",
+    "69930d4c25f124ed758773d7",
+    "69930d4c1642f60bc66327b7",
+    "69930d4c1e16b5280eb4a58b",
+    "69930d6c25f124ed758773da"
+  ]
+}

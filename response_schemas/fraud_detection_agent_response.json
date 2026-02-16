@@ -1,0 +1,29 @@
+{
+  "agent_name": "Fraud Detection Agent",
+  "agent_id": "69930d4c1e16b5280eb4a58b",
+  "description": "Analyzes claim patterns for fraud indicators and returns a fraud risk score (0-100) with reasoning",
+  "agent_type": "json",
+  "accessor": "result - contains fraud_score, risk_level, duplicate_claim_detected, amount_anomaly, timing_suspicious, inconsistencies_found, fraud_indicators, reasoning, recommendation",
+  "response_schema": {
+    "fraud_score": "number",
+    "risk_level": "string",
+    "duplicate_claim_detected": "boolean",
+    "amount_anomaly": "boolean",
+    "timing_suspicious": "boolean",
+    "inconsistencies_found": "string",
+    "fraud_indicators": "string",
+    "reasoning": "string",
+    "recommendation": "string"
+  },
+  "example_response": {
+    "fraud_score": 15,
+    "risk_level": "low",
+    "duplicate_claim_detected": false,
+    "amount_anomaly": false,
+    "timing_suspicious": false,
+    "inconsistencies_found": "None",
+    "fraud_indicators": "None",
+    "reasoning": "Claim details are consistent. Amount is within normal range for auto collision. No duplicate claims detected. Timing is not suspicious.",
+    "recommendation": "Proceed with standard processing. No fraud concerns identified."
+  }
+}

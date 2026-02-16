@@ -1,0 +1,29 @@
+{
+  "agent_name": "Intake Parser Agent",
+  "agent_id": "69930d4c25f124ed758773d7",
+  "description": "Extracts and structures claim data from submitted forms into a standardized claim object",
+  "agent_type": "json",
+  "accessor": "result - contains claimant_name, policy_number, incident_type, incident_date, incident_description, claimed_amount, location, documents_described, parsing_notes",
+  "response_schema": {
+    "claimant_name": "string",
+    "policy_number": "string",
+    "incident_type": "string",
+    "incident_date": "string",
+    "incident_description": "string",
+    "claimed_amount": "number",
+    "location": "string",
+    "documents_described": "string",
+    "parsing_notes": "string"
+  },
+  "example_response": {
+    "claimant_name": "John Smith",
+    "policy_number": "POL-2025-001234",
+    "incident_type": "auto",
+    "incident_date": "2026-02-10",
+    "incident_description": "Rear-end collision at intersection of Main St and Oak Ave. Other driver ran a red light.",
+    "claimed_amount": 15000,
+    "location": "Main St and Oak Ave, Springfield, IL",
+    "documents_described": "Police report #2026-0210-A, Photos of vehicle damage (3), Insurance card copy",
+    "parsing_notes": "All required fields present. Claimed amount appears reasonable for auto collision."
+  }
+}

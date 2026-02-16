@@ -1,0 +1,30 @@
+{
+  "agent_name": "Approval Agent",
+  "agent_id": "69930d6c25f124ed758773da",
+  "description": "Executes final claim disposition (approve/reject) after human review of flagged claims",
+  "agent_type": "json",
+  "accessor": "result - contains claim_id, decision, decision_reasoning, disposition_summary, next_steps, payout_authorized, payout_amount, conditions, review_notes",
+  "auto_generated": true,
+  "response_schema": {
+    "claim_id": "string",
+    "decision": "string",
+    "decision_reasoning": "string",
+    "disposition_summary": "string",
+    "next_steps": "string",
+    "payout_authorized": "boolean",
+    "payout_amount": "number",
+    "conditions": "string",
+    "review_notes": "string"
+  },
+  "example_response": {
+    "claim_id": "CLM-48271",
+    "decision": "Approved",
+    "decision_reasoning": "Claim validated with low fraud risk. All documentation present and incident details consistent.",
+    "disposition_summary": "Auto collision claim approved for full payout after human review confirmed validity.",
+    "next_steps": "Payout will be processed within 5-7 business days. Claimant will receive confirmation email.",
+    "payout_authorized": true,
+    "payout_amount": 15000,
+    "conditions": "None",
+    "review_notes": "Standard approval. No additional conditions required."
+  }
+}

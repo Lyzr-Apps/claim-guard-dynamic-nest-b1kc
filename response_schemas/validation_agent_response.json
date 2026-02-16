@@ -1,0 +1,27 @@
+{
+  "agent_name": "Validation Agent",
+  "agent_id": "69930d4c1642f60bc66327b7",
+  "description": "Checks claim completeness, verifies policy eligibility, flags missing fields, validates amounts against policy limits",
+  "agent_type": "json",
+  "accessor": "result - contains is_valid, completeness_score, missing_fields, policy_eligible, coverage_confirmed, amount_within_limits, validation_notes, flags",
+  "response_schema": {
+    "is_valid": "boolean",
+    "completeness_score": "number",
+    "missing_fields": "string",
+    "policy_eligible": "boolean",
+    "coverage_confirmed": "boolean",
+    "amount_within_limits": "boolean",
+    "validation_notes": "string",
+    "flags": "string"
+  },
+  "example_response": {
+    "is_valid": true,
+    "completeness_score": 95,
+    "missing_fields": "None",
+    "policy_eligible": true,
+    "coverage_confirmed": true,
+    "amount_within_limits": true,
+    "validation_notes": "All fields complete. Auto policy covers collision incidents. Claimed amount of $15,000 is within the $200K auto limit.",
+    "flags": "None"
+  }
+}
